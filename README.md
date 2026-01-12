@@ -10,8 +10,8 @@ Bienvenue dans ce TP SQL qui vous permettra de manipuler les commandes de base e
 2. **Importez le fichier `init.sql`** fourni dans votre base de données MySQL.  
    Il contient le script de création et peuplement initial de la base.
 3. **Créez un fichier `reponses.sql`** à la racine du projet.
-4. Rédigez toutes vos requêtes SQL dans ce fichier, **une requête par exercice**.
-5. Une fois le travail terminé, **poussez (`push`) vos modifications** sur votre dépôt forké.
+5. Rédigez toutes vos requêtes SQL dans ce fichier, **une requête par exercice**.
+6. Une fois le travail terminé, **poussez (`push`) vos modifications** sur votre dépôt forké.
 
 ---
 
